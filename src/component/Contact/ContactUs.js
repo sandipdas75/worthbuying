@@ -12,7 +12,6 @@ const ContactUs = () => {
       <div className="contact-details">
         <h2>Our Details</h2>
         <ul>
-          <li><strong>Name:</strong> Sandip</li>
           <li><strong>Address:</strong> WorthBuying, Sarjapur Road, Sompura Gate, Bangalore, Karnataka, India</li>
           <li><strong>Phone Number:</strong> +91 7676471545</li>
           <li><strong>Email:</strong> <a href="mailto:your-email@example.com">worthbuyingsjblr@gmail.com
