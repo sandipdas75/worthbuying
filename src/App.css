@@ -1,0 +1,125 @@
+/* File: src/App.css */
+
+/* ---------- Base Styles ---------- */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background: #f4f6f8;
+  color: #333;
+}
+
+.container {
+  text-align: center;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* ---------- Header ---------- */
+header {
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ---------- Product Grid ---------- */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  padding: 40px 60px;
+}
+
+/* ---------- Product Card ---------- */
+.product-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* ---------- Product Image ---------- */
+.product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+
+/* ---------- Product Info ---------- */
+.product-card h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin: 15px 15px 5px;
+  color: #222;
+  min-height: 50px;
+}
+
+.product-card p {
+  margin: 6px 15px;
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.4;
+}
+
+.price {
+  color: #2a9d8f;
+  font-weight: 600;
+}
+
+/* ---------- Highlighted Details ---------- */
+.product-card .price:nth-of-type(2),
+.product-card .price:nth-of-type(3) {
+  color: #16a34a;
+  font-weight: 500;
+}
+
+/* ---------- Button ---------- */
+button {
+  background: linear-gradient(90deg, #007bff, #0056b3);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  margin: 15px;
+  align-self: flex-start;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #0056b3, #003c8f);
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #fff;
+  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.05);
+  color: #777;
+  font-size: 0.9rem;
+  margin-top: 40px;
+}
+
+/* ---------- Responsive Tweaks ---------- */
+@media (max-width: 600px) {
+  .product-grid {
+    padding: 20px;
+  }
+
+  .product-card img {
+    height: 180px;
+  }
+}
